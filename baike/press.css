@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family:'Roboto' sans-serif;
+    background-color: #7a7a7a;
+    background-color: #babfc3b1;
+
+}
+
+
+.hero-section {
+  background-color: #f9fdfb;
+}
+
+
+.navbar-nav .nav-link{
+    color: #00AA2F;
+    font-size: 20px;
+}
+
+.navbar-nav .nav-link:hover{
+    border-top: 4px solid #00AA2F;
+    font-weight: bold;
+}
+
+.dropdown-menu li a{
+    color: #00AA2F;
+    font-size: 15px;
+
+}
+
+
+.collapse .btn {
+  background-color: #00AA2F;
+}
+
+.collapse .btn{
+  border-color: #00AA2F;
+  color: white;
+}
+
+.collapse .btn:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid #00AA2F;
+}
+
+.hero1 {
+  background: #1e7e34;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+.hero1 h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
